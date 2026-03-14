@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术支持 - MedCabinet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .section p {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+        
+        .contact-box {
+            background: #f8f9ff;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid #e8eaff;
+        }
+        
+        .contact-box h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .email-link {
+            display: inline-block;
+            color: #667eea;
+            font-size: 1.2em;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 12px 24px;
+            background: white;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .email-link:hover {
+            background: #667eea;
+            color: white;
+        }
+        
+        .faq-item {
+            background: #f8f9ff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .faq-item h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .faq-item p {
+            color: #666;
+            margin-bottom: 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #555;
+            font-size: 1.05em;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9ff;
+            color: #888;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>技术支持</h1>
+            <p>MedCabinet - 您的家庭药物库存管理助手</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>联系我们</h2>
+                <p>如果您在使用 MedCabinet 过程中遇到任何问题，或有任何建议和反馈，请随时与我们联系。我们会在 24 小时内回复您。</p>
+                
+                <div class="contact-box">
+                    <h3>📧 技术支持邮箱</h3>
+                    <a href="mailto:iocompile67692@gmail.com" class="email-link">iocompile67692@gmail.com</a>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>常见问题</h2>
+                
+                <div class="faq-item">
+                    <h3>如何添加药物到库存？</h3>
+                    <p>点击首页的"+"按钮，您可以通过扫描条形码、拍照或手动输入的方式添加药物。系统会自动识别药物信息并记录有效期。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>药物过期提醒是如何工作的？</h3>
+                    <p>MedCabinet 会在药物过期前 3 个月自动发送提醒通知，让您有充足的时间决定是否重新购买。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>如何与家人共享药物库存？</h3>
+                    <p>在设置中开启 iCloud 同步功能，您的药物库存将自动同步到所有使用同一 Apple ID 的家庭成员设备上。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>数据存储在哪里？</h3>
+                    <p>您的所有数据默认存储在设备本地。如果开启了 iCloud 同步，数据会加密存储在您的 iCloud 账户中，我们不会在服务器上存储任何用户数据。</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>如何导出药物清单？</h3>
+                    <p>在设置中选择"导出数据"，您可以将药物库存导出为 PDF 或 CSV 格式，方便用于保险报销或医生咨询。</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>应用功能</h2>
+                <ul class="feature-list">
+                    <li>智能药物库存管理</li>
+                    <li>自动过期日期追踪</li>
+                    <li>条形码扫描快速录入</li>
+                    <li>药物照片记录</li>
+                    <li>家庭成员共享</li>
+                    <li>离线使用支持</li>
+                    <li>数据导出功能</li>
+                    <li>隐私优先设计</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>反馈与建议</h2>
+                <p>我们非常重视用户的反馈和建议。如果您有任何想法帮助我们改进 MedCabinet，或者希望看到某些新功能，请通过上述邮箱与我们联系。</p>
+                <p>您的意见将帮助我们打造更好的药物管理体验。</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 MedCabinet. All rights reserved.</p>
+            <p>最后更新：2026年3月14日</p>
+        </div>
+    </div>
+</body>
+</html>
